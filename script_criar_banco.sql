@@ -1,7 +1,3 @@
--- Criação do banco de dados (descomente se necessário)
--- CREATE DATABASE livraria;
--- USE livraria;
-
 -- Tabela Autor
 CREATE TABLE Autor (
     id INT PRIMARY KEY AUTO_INCREMENT,
@@ -25,4 +21,5 @@ CREATE TABLE Livro (
     preco DECIMAL(6,2),
     FOREIGN KEY (autor_id) REFERENCES Autor(id),
     FOREIGN KEY (categoria_id) REFERENCES Categoria(id)
+
 );
